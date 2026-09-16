@@ -1,27 +1,99 @@
 <h1 align="center">Hi 👋, I'm Shehab Khaled Roshdy</h1>
-<h3 align="center">Computer Engineering Student | Backend Developer | Systems & AI Enthusiast</h3>
+<h3 align="center">Computer Engineer | AI & Systems Software Engineer | Open-Source Contributor</h3>
 
-<img align="right" alt="Coding" width="400" src="https://j.gifs.com/mLnWo7.gif">
+<p align="center">
+  I build AI agents, developer tooling, systems software, and infrastructure.
+</p>
 
-<p align="left">
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=shehab299&label=Profile%20views&color=0e75b6&style=flat" alt="shehab299" />
 </p>
 
-- 🎓 **Senior Computer Engineering student** @ Cairo University
-- 🛠️ Currently building a **Document Flow Automation System** for academic workflows  
-- 💡 Passionate about **LLM systems, backend architectures**, and **real-time applications**  
-- 👨‍💻 Interned at **Google Summer of Code** and **Siemens R&D**  
-- 📬 Reach me at **shehab299@outlook.com**
+### 👨‍💻 About Me
+
+* 🎓 Computer Engineering graduate from **Cairo University**
+* 🤖 **AI Engineer @ Stakpak**, building security-first autonomous infrastructure tooling
+* ⚙️ Former **R&D Software Engineer @ Siemens**, working with C/C++, Linux, networking, CUDA, and developer tooling
+* 🌍 **Google Summer of Code 2024** contributor with GRAME Association
+* 🔬 Published ML research at **MIDL 2025 / PMLR**
+* 🦀 Interested in **AI Agents, Systems Programming, Distributed Systems, Rust, and Developer Infrastructure**
+* 📬 Reach me at **[shehab299@outlook.com](mailto:shehab299@outlook.com)**
 
 ---
 
-### 🧠 Areas of Interest
-- Backend Engineering • Distributed Systems • AI Agents  
-- Real-time Web Apps • LLM-based Tooling • Game Engine Internals
+### 🧠 What I Work On
+
+* **AI Agents & LLM Systems** — tool calling, RAG, agentic search, browser automation
+* **Systems Programming** — C++, Rust, Linux, networking, debugging, performance
+* **Backend & Infrastructure** — distributed storage, APIs, databases, Docker, AWS
+* **Machine Learning** — PyTorch, NLP, computer vision, adversarial ML
 
 ---
 
-### 🔗 Connect with me
+### 🛠️ Languages & Tools
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40" alt="Python"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-original.svg" width="40" height="40" alt="Rust"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="40" height="40" alt="C"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="40" height="40" alt="C++"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" width="40" height="40" alt="PostgreSQL"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="40" height="40" alt="MongoDB"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="40" height="40" alt="Docker"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="40" height="40" alt="Linux"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" width="40" height="40" alt="PyTorch"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" width="40" height="40" alt="AWS"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opengl/opengl-original.svg" width="40" height="40" alt="OpenGL"/>
+</p>
+
+**Languages:** Python • Rust • C • C++ • JavaScript • SQL • x86 Assembly
+
+**Backend:** Express.js • Axum • PostgreSQL • MySQL • MongoDB
+
+**AI/ML:** PyTorch • Scikit-learn • NumPy • Pandas • PySpark
+
+**Infrastructure:** Docker • AWS EC2/S3 • Jenkins • GitHub Actions • Linux
+
+---
+
+### 🔬 Research
+
+#### On the Feasibility of Fréchet Radiomic Distance–Constrained Adversarial Examples
+
+Published in the **Proceedings of Machine Learning Research (PMLR), MIDL 2025**.
+
+* Studied adversarial examples constrained by **Fréchet Radiomic Distance**
+* Developed a gradient-free multi-objective optimization framework
+* Used **MOPSO + DCT-domain optimization** to balance adversarial strength and radiomic similarity
+
+---
+
+### 📈 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=shehab299&show_icons=true&count_private=true&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shehab299&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shehab299&langs_count=10&hide_border=true&layout=compact" />
+</p>
+
+---
+
+### ✍️ Writing
+
+* [The Big Deal with Types in Programming](https://medium.com/@shehab299/the-big-deal-with-types-in-programming-752d4db4048c)
+* [Leveling Up C with A+](https://medium.com/@shehab299/leveling-up-c-with-a-plus-20420617d6a2)
+
+---
+
+### 🔗 Connect With Me
+
 <p align="left">
   <a href="https://twitter.com/boywhodidnlive" target="_blank">
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" height="30" width="40" />
@@ -30,67 +102,3 @@
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40" />
   </a>
 </p>
-
----
-
-### 🧰 Languages & Tools
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opengl/opengl-original.svg" width="40" height="40"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="40" height="40"/>
-</p>
-
----
-
-### 📈 GitHub Stats
-<a href="http://www.github.com/shehab299"><img src="https://github-readme-stats.vercel.app/api?username=shehab299&show_icons=true&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true" /></a>
-
-<a href="http://www.github.com/shehab299"><img src="https://github-readme-streak-stats.herokuapp.com/?user=shehab299&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
-
-<a href="https://github.com/shehab299"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shehab299&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20Languages" /></a>
-
----
-
-### 🚀 Featured Projects
-
-<div width="100%" align="center">
-
-<a href="https://github.com/shehab299/iLLMs" align="left">
-  <img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=shehab299&repo=iLLMs&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true" />
-</a>
-
-<a href="https://github.com/Asmaa-204/DuckDive" align="right">
-  <img align="right" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=Asmaa-204&repo=DuckDive&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true" />
-</a>
-
-</div>
-
-<br /><br /><br /><br /><br /><br /><br />
-
-<div width="100%" align="center">
-
-<a href="https://github.com/shehab299/ItadenBattleGame" align="left">
-  <img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=shehab299&repo=ItadenBattleGame&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true" />
-</a>
-
-<a href="https://github.com/shehab299/Resume-Builder" align="right">
-  <img align="right" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=shehab299&repo=Resume-Builder&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true" />
-</a>
-
-</div>
-
----
-### ✍️ Writing
-
-- [The Big Deal with Types in Programming](https://medium.com/@shehab299/the-big-deal-with-types-in-programming-752d4db4048c)  
-- [Leveling Up C with A+](https://medium.com/@shehab299/leveling-up-c-with-a-plus-20420617d6a2)
-
----
-
