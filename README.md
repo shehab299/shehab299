@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Shehab Khaled </h1>
+<h1 align="center">Hi, I'm Shehab Khaled </h1>
 <h3 align="center">AI & Systems Software Engineer | Open-Source Contributor</h3>
 
 <p align="center">
