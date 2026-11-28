@@ -21,15 +21,6 @@
 
 ---
 
-### 🧠 What I Work On
-
-* **AI Agents & LLM Systems** — tool calling, RAG, agentic search, browser automation
-* **Systems Programming** — C++, Rust, Linux, networking, debugging, performance
-* **Backend & Infrastructure** — distributed storage, APIs, databases, Docker, AWS
-* **Machine Learning** — PyTorch, NLP, computer vision, adversarial ML
-
----
-
 ### 🛠️ Languages & Tools
 
 <p align="left">
