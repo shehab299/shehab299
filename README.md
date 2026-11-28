@@ -22,6 +22,7 @@
 I write about AI agents, programming languages, and systems engineering.
 
 * [The Good, the Cached and the Ugly](https://shehab299.substack.com/p/the-good-the-cached-and-the-ugly) — A jargon-friendly guide to prompt caching and building cache-friendly agents.
+* [Linux Graphics: All the Layers You Didn't Need Until You Did](https://medium.com/@shehab299/linux-graphics-all-the-layers-you-didnt-need-until-you-did-d6893f6998a8)
 * [The Big Deal with Types in Programming](https://medium.com/@shehab299/the-big-deal-with-types-in-programming-752d4db4048c)
 * [Leveling Up C with A+](https://medium.com/@shehab299/leveling-up-c-with-a-plus-20420617d6a2)
 
