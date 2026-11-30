@@ -7,7 +7,7 @@
 
 ### 👨‍💻 About Me
 
-* 🦀 Currently building **Rusty**, an AI coding agent written in Rust.
+* 🦀 Currently building **Barq**, an AI coding agent written in Rust.
 * 🤖 Former **Founding Engineer @ Stakpak (acquired by Vercel)**, building autonomous infrastructure agents.
 * ⚙️ Former **R&D Software Engineer @ Siemens**, working with C/C++, Linux, networking, CUDA, and developer tooling.
 * 🌍 **Google Summer of Code 2024** contributor with GRAME Association.
@@ -32,7 +32,7 @@ Follow my writing on [Medium](https://medium.com/@shehab299) and [Substack](http
 
 ### 🚀 Currently Building
 
-#### [Rusty](https://github.com/shehab299/Rusty)
+#### [Barq](https://github.com/shehab299/Barq)
 
 An AI coding agent written in Rust, built around a simple, minimal architecture that is easy to understand, extend, and experiment with.
 
