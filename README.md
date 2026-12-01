@@ -7,7 +7,7 @@
 
 ### 👨‍💻 About Me
 
-* 🦀 Currently building **Barq**, an AI coding agent written in Rust.
+* 🦀 Currently building **dumbass**, an AI coding agent written in Rust.
 * 🤖 Former **Founding Engineer @ Stakpak (acquired by Vercel)**, building autonomous infrastructure agents.
 * ⚙️ Former **R&D Software Engineer @ Siemens**, working with C/C++, Linux, networking, CUDA, and developer tooling.
 * 🌍 **Google Summer of Code 2024** contributor with GRAME Association.
