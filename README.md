@@ -32,7 +32,7 @@ Follow my writing on [Medium](https://medium.com/@shehab299) and [Substack](http
 
 ### 🚀 Currently Building
 
-#### [Barq](https://github.com/shehab299/Barq)
+#### [dumbass](https://github.com/shehab299/dumbass)
 
 An AI coding agent written in Rust, built around a simple, minimal architecture that is easy to understand, extend, and experiment with.
 
